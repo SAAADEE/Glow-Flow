@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hair Accessories</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="curly.html">Curly Hair Care</a>
+<a href="wavy.html">Wavy Hair Care</a>
+<a href="straight.html">Straight Hair Care</a>
+<a href="colored.html">Colored Hair Care</a>
+<a href="accessories.html">Hair Accessories</a>
+<a href="cart.html">🛒 Cart <span id="cart-count" class="cart-count">0</span></a>
+</nav>
+
+<img src="accessories-banner.jpg" class="section-image" alt="Hair Accessories Banner">
+
+<h1 style="text-align:center;">Hair Accessories</h1>
+
+<div class="products">
+
+<div class="product">
+<img src="a1.jpg" alt="Silk Scrunchie">
+<h3>Silk Scrunchie</h3>
+<p>25 SAR</p>
+<button onclick="addToCart('Silk Scrunchie',25)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="a2.jpg" alt="Wide Tooth Comb">
+<h3>Wide Tooth Comb</h3>
+<p>30 SAR</p>
+<button onclick="addToCart('Wide Tooth Comb',30)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="a3.jpg" alt="Hair Claw Clip">
+<h3>Hair Claw Clip</h3>
+<p>22 SAR</p>
+<button onclick="addToCart('Hair Claw Clip',22)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="a4.jpg" alt="Microfiber Hair Towel">
+<h3>Microfiber Hair Towel</h3>
+<p>35 SAR</p>
+<button onclick="addToCart('Microfiber Hair Towel',35)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="a5.jpg" alt="Detangling Brush">
+<h3>Detangling Brush</h3>
+<p>40 SAR</p>
+<button onclick="addToCart('Detangling Brush',40)">Add to Cart</button>
+</div>
+
+</div>
+
+<button onclick="topFunction()" id="topBtn">↑</button>
+
+<footer>
+© 2026 Glow & Flow. All Rights Reserved.
+</footer>
+
+</body>
+</html>

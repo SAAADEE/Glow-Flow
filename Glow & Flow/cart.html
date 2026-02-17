@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cart - Glow & Flow</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="curly.html">Curly Hair Care</a>
+<a href="wavy.html">Wavy Hair Care</a>
+<a href="straight.html">Straight Hair Care</a>
+<a href="colored.html">Colored Hair Care</a>
+<a href="accessories.html">Hair Accessories</a>
+<a href="cart.html">🛒 Cart <span id="cart-count" class="cart-count">0</span></a>
+</nav>
+
+<div class="container">
+<h1>🛒 Your Cart</h1>
+
+<div id="cart-items"></div>
+<h3>Total: <span id="total">0</span> SAR</h3>
+
+<button onclick="completePayment()">Checkout</button>
+
+<p id="successMessage" style="display:none; color:green; font-weight:bold;">
+🎉 Payment successful! Thank you for shopping at Glow & Flow 💖
+</p>
+
+</div>
+
+<footer>
+© 2026 Glow & Flow. All Rights Reserved.
+</footer>
+
+</body>
+</html>

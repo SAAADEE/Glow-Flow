@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wavy Hair Care</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="curly.html">Curly Hair Care</a>
+<a href="wavy.html">Wavy Hair Care</a>
+<a href="straight.html">Straight Hair Care</a>
+<a href="colored.html">Colored Hair Care</a>
+<a href="accessories.html">Hair Accessories</a>
+<a href="cart.html">🛒 Cart <span id="cart-count" class="cart-count">0</span></a>
+</nav>
+
+<img src="wavy-banner.jpg" class="section-image" alt="Wavy Hair Banner">
+
+<h1 style="text-align:center;">Wavy Hair Care</h1>
+
+<div class="products">
+
+<div class="product">
+<img src="w1.jpg" alt="Wavy Moisture Shampoo">
+<h3>Wavy Moisture Shampoo</h3>
+<p>50 SAR</p>
+<button onclick="addToCart('Wavy Moisture Shampoo',50)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="w2.jpg" alt="Wavy Soft Conditioner">
+<h3>Wavy Soft Conditioner</h3>
+<p>48 SAR</p>
+<button onclick="addToCart('Wavy Soft Conditioner',48)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="w3.jpg" alt="Wave Definition Cream">
+<h3>Wave Definition Cream</h3>
+<p>55 SAR</p>
+<button onclick="addToCart('Wave Definition Cream',55)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="w4.jpg" alt="Wave Leave-In Spray">
+<h3>Wave Leave-In Spray</h3>
+<p>52 SAR</p>
+<button onclick="addToCart('Wave Leave-In Spray',52)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="w5.jpg" alt="Light Hold Mousse">
+<h3>Light Hold Mousse</h3>
+<p>45 SAR</p>
+<button onclick="addToCart('Light Hold Mousse',45)">Add to Cart</button>
+</div>
+
+</div>
+
+<button onclick="topFunction()" id="topBtn">↑</button>
+
+<footer>
+© 2026 Glow & Flow. All Rights Reserved.
+</footer>
+
+</body>
+</html>
